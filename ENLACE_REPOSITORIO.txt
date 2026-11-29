@@ -1,0 +1,23 @@
+================================================================================
+CONTROL DE VERSIONAMIENTO GIT Y ENLACE DEL REPOSITORIO
+================================================================================
+Proyecto Formativo: Construcción de software integrador de tecnologías orientadas a servicios (TechServices)
+Evidencia: GA7-220501096-AA2-EV02 - Módulos de software codificados y probados (Web con Servlets y JSP)
+Aprendiz: Juan Felipe Castañeda Cortes
+Programa: Análisis y Desarrollo de Software (ADSO) - SENA
+
+ENLACE DEL REPOSITORIO REMOTO (GITHUB):
+https://github.com/JFInfluyente1224/techservices-web-servlets-jsp
+
+ESTRUCTURA DE RAMAS Y COMMITS APLICADA EN GIT:
+- Rama principal: main (versión estable desplegable WAR)
+- Rama de desarrollo: develop (integración de vistas JSP y Servlets)
+- Rama de característica: feature/servlets-get-post-jsp
+
+HISTORIAL DE COMMITS DOCUMENTADO:
+1. feat(config): estructura Maven Web, ConexionBD JDBC y script SQL techservices_db
+2. feat(model-dao): entidad OrdenServicio y operaciones CRUD en OrdenServicioDAO
+3. feat(controller): OrdenServicioServlet con manejo de peticiones HTTP GET y POST
+4. feat(view-jsp): formularios HTML en index.html y vistas dinámicas ordenes.jsp / editar_orden.jsp
+5. docs(readme): guía de despliegue en Apache Tomcat 10+ y pruebas funcionales
+================================================================================

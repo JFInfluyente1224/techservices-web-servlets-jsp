@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechServices SOA - Módulo Web Servlets y JSP</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">TechServices <span>SOA Web</span></div>
+        <nav>
+            <a href="index.html" class="active">Inicio</a>
+            <a href="OrdenServicioServlet?accion=listar">Panel de Órdenes (JSP)</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero-card">
+            <h1>Plataforma Integradora de Servicios Tecnológicos</h1>
+            <p>Módulo Web desarrollado con <strong>Java Servlets (GET / POST)</strong>, páginas dinámicas <strong>JSP</strong>, <strong>JSTL</strong> y conexión <strong>JDBC - MySQL</strong>.</p>
+            <p class="meta">Aprendiz: Juan Felipe Castañeda Cortes | Programa: Análisis y Desarrollo de Software (ADSO) - SENA</p>
+            <div class="actions">
+                <a href="OrdenServicioServlet?accion=listar" class="btn btn-primary">Gestionar Órdenes de Servicio</a>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Registro Rápido de Orden de Servicio (Formulario HTML &rarr; Servlet POST)</h2>
+            <form action="OrdenServicioServlet" method="POST" class="form-grid">
+                <input type="hidden" name="accion" value="insertar">
+
+                <div class="form-group">
+                    <label for="codigoOrden">Código de Orden *</label>
+                    <input type="text" id="codigoOrden" name="codigoOrden" placeholder="Ej. ORD-2026-004" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="clienteNombre">Cliente Corporativo *</label>
+                    <input type="text" id="clienteNombre" name="clienteNombre" placeholder="Nombre de la empresa" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="servicioSolicitado">Servicio Tecnológico *</label>
+                    <select id="servicioSolicitado" name="servicioSolicitado" required>
+                        <option value="Mantenimiento Servidores Linux">Mantenimiento Servidores Linux</option>
+                        <option value="Configuración Red y Firewall">Configuración Red y Firewall</option>
+                        <option value="Desarrollo Módulo API REST">Desarrollo Módulo API REST</option>
+                        <option value="Auditoría Seguridad Informática">Auditoría Seguridad Informática</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="tecnicoAsignado">Técnico Especialista *</label>
+                    <input type="text" id="tecnicoAsignado" name="tecnicoAsignado" value="Juan Felipe Castañeda" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="estado">Estado Inicial *</label>
+                    <select id="estado" name="estado" required>
+                        <option value="PENDIENTE">PENDIENTE</option>
+                        <option value="EN PROCESO">EN PROCESO</option>
+                        <option value="FINALIZADO">FINALIZADO</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="valorEstimado">Valor Estimado (COP) *</label>
+                    <input type="number" step="0.01" id="valorEstimado" name="valorEstimado" placeholder="350000.00" required>
+                </div>
+
+                <div class="form-actions full-width">
+                    <button type="submit" class="btn btn-primary">Registrar Orden (POST)</button>
+                    <button type="reset" class="btn btn-secondary">Limpiar Campos</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
